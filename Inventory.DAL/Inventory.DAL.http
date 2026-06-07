@@ -1,0 +1,6 @@
+@Inventory.DAL_HostAddress = http://localhost:5225
+
+GET {{Inventory.DAL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

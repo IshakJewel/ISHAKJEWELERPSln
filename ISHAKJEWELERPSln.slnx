@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Inventory.Application/Inventory.Application.csproj" Id="2a190fa7-5c6c-44f8-be27-4295edf5b2d9" />
+  <Project Path="Inventory.Domain/Inventory.Domain.csproj" Id="d1906ad9-4f26-4c9b-889e-08dc8f2c5a5e" />
+  <Project Path="Inventory.Infrastructure/Inventory.Infrastructure.csproj" Id="9ff32f42-7cc4-4bf1-bd4e-4d877761a78d" />
+  <Project Path="Inventory.Shared/Inventory.Shared.csproj" Id="24e37706-2966-4faa-8781-f781c1e030e8" />
+  <Project Path="ISHAKJEWELERP.Api/ISHAKJEWELERP.Api.csproj" />
+</Solution>
